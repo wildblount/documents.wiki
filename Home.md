@@ -1,4 +1,4 @@
-App Listings:
+App List:
 
 * [Wortrix](Wortrix)
 * [Stormeter](Stormeter)
